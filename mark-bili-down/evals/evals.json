@@ -1,0 +1,23 @@
+{
+  "skill_name": "mark-bili-down",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use mark-bili-down to summarize this Bilibili teaching video into a Markdown study note: https://www.bilibili.com/video/BVxxxxxx/",
+      "expected_output": "The agent should use mark-bili-down, try subtitles first, create a condensed-title Markdown study note, clean intermediate artifacts, and return only the final note link.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这个 B 站视频没有字幕，也帮我总结成可直接学习的 md 文档。",
+      "expected_output": "The agent should not stop at missing subtitles; it should download audio, use Whisper ASR, create a study note, clean intermediate artifacts, and return only the final note link.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Extract the transcript from this Bilibili video only. Do not summarize it.",
+      "expected_output": "The agent should run the workflow to produce transcript.txt and return the transcript path with a short confirmation instead of creating a polished study note.",
+      "files": []
+    }
+  ]
+}

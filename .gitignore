@@ -11,6 +11,12 @@ Notes/VideoSummaries/
 **/transcript_raw.json
 **/summary-input.md
 **/manifest.json
+**/*.mp3
+**/*.m4a
+**/*.wav
+**/*.webm
+**/*.aac
+**/*.opus
 
 # Local/editor files
 .DS_Store
